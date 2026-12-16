@@ -1,0 +1,16 @@
+{
+ "method": "rules",
+ "text": "natural",
+ "split": "test",
+ "jobs_scored": 548,
+ "jobs_not_rewritten": 202,
+ "job_type": 0.936,
+ "skill": 0.967,
+ "priority": 0.679,
+ "window": 1.0,
+ "location": 1.0,
+ "all_fields": 0.639,
+ "emergency_recall": 0.922,
+ "false_emergencies": 12,
+ "cost_usd": 0.0
+}

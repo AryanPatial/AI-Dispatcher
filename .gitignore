@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+results/cache/
+results/spend_ledger.jsonl
+build/
+INTERVIEW_NOTES.md
+results/aws_endpoint.txt
+results/smoke_test.log

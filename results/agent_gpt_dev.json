@@ -1,0 +1,11 @@
+{
+ "which": "gpt",
+ "split": "dev",
+ "scenarios": 10,
+ "correct": 7,
+ "correct_rate": 0.7,
+ "replanned": 9,
+ "tool_errors": 0,
+ "avg_tool_calls": 4.6,
+ "cost_usd": 0.009
+}

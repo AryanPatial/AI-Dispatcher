@@ -1,0 +1,16 @@
+{
+ "method": "gpt",
+ "text": "template",
+ "split": "test",
+ "jobs_scored": 750,
+ "jobs_not_rewritten": 0,
+ "job_type": 0.98,
+ "skill": 0.995,
+ "priority": 0.909,
+ "window": 0.992,
+ "location": 1.0,
+ "all_fields": 0.881,
+ "emergency_recall": 1.0,
+ "false_emergencies": 21,
+ "cost_usd": 0.094
+}

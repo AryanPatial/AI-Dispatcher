@@ -1,0 +1,6 @@
+ortools
+boto3
+pandas
+streamlit
+pytest
+python-docx

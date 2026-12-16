@@ -1,0 +1,11 @@
+{
+ "which": "claude",
+ "split": "test",
+ "scenarios": 20,
+ "correct": 19,
+ "correct_rate": 0.95,
+ "replanned": 18,
+ "tool_errors": 0,
+ "avg_tool_calls": 4.3,
+ "cost_usd": 0.1943
+}

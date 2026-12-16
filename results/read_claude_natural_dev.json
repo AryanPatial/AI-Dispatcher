@@ -1,0 +1,16 @@
+{
+ "method": "claude",
+ "text": "natural",
+ "split": "dev",
+ "jobs_scored": 269,
+ "jobs_not_rewritten": 96,
+ "job_type": 0.993,
+ "skill": 1.0,
+ "priority": 0.822,
+ "window": 0.993,
+ "location": 1.0,
+ "all_fields": 0.81,
+ "emergency_recall": 1.0,
+ "false_emergencies": 3,
+ "cost_usd": 0.3979
+}
